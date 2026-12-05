@@ -9,7 +9,7 @@
 	<link rel="stylesheet" type="text/css" href="css/jquery.qtip.css" />
 	<link rel="stylesheet" type="text/css" href="css/ion.rangeSlider.css" />
 	<link rel="stylesheet" type="text/css" href="css/ion.rangeSlider.skinNice.css" />
-    <link rel="stylesheet" type="text/css" href="css/style.css?v=1.1" />
+    <link rel="stylesheet" type="text/css" href="css/style.css?v=1.2" />
 	<link rel="stylesheet" type="text/css" href="css/sweetalert2.css" />
 	<link rel="stylesheet" type="text/css" href="css/font-awesome.min.css" />
 	<link rel="stylesheet" type="text/css" href="css/help.css" />
@@ -50,16 +50,6 @@
 						<span class="sdt_wrap">
 							<span class="icons fa fa-2x fa-internet-explorer"> </span>
 							<span class="sdt_link">بسته اینترنت</span>
-						</span>
-					</div>
-				</div>
-				<div class="service-container" data-type="WiMax">
-					<div>
-						<div class="service-logo WiMax"></div>
-						<span class="sdt_active"></span>
-						<span class="sdt_wrap" >
-							<span class="icons fa fa-2x fa-wifi"> </span>
-							<span class="sdt_link">وایمکس</span>
 						</span>
 					</div>
 				</div>
@@ -213,7 +203,7 @@
 									</div>
 									<div class="Magiccharge">
 										<input type="checkbox" value="1" id="magiccharge" name="data[Magic]">
- 										<label for="magiccharge">شارژ شگفت انگیز </label> 
+ 										<label for="magiccharge">شارژ شورانگیز </label> 
 									</div>
 									<div class="NonCreditMTN">
 										<input type="checkbox" value="1" id="NonCreditMTN" name="data[NonCreditMTN]">
@@ -418,7 +408,7 @@
 	<script type="text/javascript" src="js/jquery.easing.1.3.js"></script>
     <script type="text/javascript" src="js/jquery.cookie.js"></script>
 	<script type="text/javascript" src="js/sweetalert2.js"></script>
-    <script type='text/javascript' src='js/charge.js?v=1.2'></script>
+    <script type='text/javascript' src='js/charge.js?v=1.3'></script>
 	<script type="text/javascript" src="https://cdn.zarinpal.com/zarinak/v1/checkout.js"></script>
 	<script type="text/javascript">
 		var WebserviceID = <?php echo '"' . $config['webserviceID'] . '"'; ?>;
